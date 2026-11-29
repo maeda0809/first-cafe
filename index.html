@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sunrise cafe</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="reset.css">
+    <link href="https://googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+   <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+<header class="header header-container ob-container">
+  <h3>GOOD DAYS COFFEE</h3>
+
+  <!-- ★追加：状態を記憶するチェックボックス -->
+  <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+  <!-- ★変更：buttonタグではなくlabelタグにする -->
+  <label for="menu-toggle" class="hamburger" aria-label="メニューを開く">
+    <span></span>
+    <span></span>
+    <span></span>
+  </label>
+
+  <!-- ナビとCONTACTをまとめてスマホメニュー化 -->
+  <div class="nav-wrapper">
+    <div class="header-nav">
+      <a href="#concept" class="nav-text">CONCEPT</a>
+      <a href="#menu" class="nav-text">MENU</a>
+      <a href="#gallery" class="nav-text">GALLERY</a>
+      <a href="#access" class="nav-text">ACCESS</a>
+    </div>
+    <a href="mailto:info@gooddayscoffee.com" class="nav-contact">CONTACT US</a>
+  </div>
+</header>
+    <main>
+        <article class="top">
+            <!-- 親 -->
+            <div class="top-img">
+                <img src="./images/041B1396-F8C1-4E9B-9158-2581CD49A99C.jpeg" alt="サンプル画像">
+            </div>
+
+            <div class="top-title">
+                <!-- 子 -->
+                <h3>
+                    GOOD DAYS COFFEE
+                </h3> 
+                <P>Where New York slows down.</P>
+            </div>
+        </article>
+
+
+       
+        <article id=concept class="concept-section ob-container section-target">
+            <div class="concept-title">
+                <h3>
+                    CONCEPT
+                </h3>
+                <span class="marker">Fuel your creativity, slow down your morning.</span>
+                    <br>
+                <span class="marker">朝はゆったりと、創造力にはエネルギーを。</span>
+            </div>
+
+
+            <div class="concept-content">
+
+                <div class="concept-description">
+                    <div class="text">
+                    <p> A place where new ideas and bold journeys begin in the city that never sleeps.
+                        SUN RISE CAFE offers a relaxed, inspiring space to unwind and spark your creativity.
+                        With soft morning light and crafted coffee, we fuel and support everyone chasing their dreams in New York.
+                    </p>
+                    <p>
+                        眠らない街・ニューヨークで、新しいアイデアや挑戦が生まれる場所。
+                        SUN RISE CAFEは、ゆったりと心を解きほぐしながら、自分らしいクリエイティブに向き合えるカフェです。
+                        朝の柔らかな光とこだわりのコーヒーで、この街で夢を追うすべての人々の毎日を応援します。
+                    </p>
+                    </div>
+
+                    <div class="concept-badge">
+                        <div class="service-button">
+                            <i class="fa-solid fa-mug-hot"></i>
+                            <h3>Specialty Roast Coffee</h3>
+                            <p>こだわりの自家焙煎コーヒー</p>
+                        </div>
+
+                        <div class="service-button">
+                            <i class="fa-solid fa-wifi"></i>
+                            <h3>ree Wi-Fi & Power Outlets</h3>
+                            <p>全席電源・高速Wi-Fi完備/p>
+                        </div>
+
+                        <div class="service-button">
+                            <i class="fa-solid fa-palette"></i>
+                            <h3>Open Gallery for Creators</h3>
+                            <p>クリエイターのための作品展示スペース</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="concept-img">
+                    <img src="./images/IMG_6104.jpeg" alt="サンプル画像">
+                </div>
+            </div>
+        </article>
+
+
+        <article id=menu class="memu-section section-target">
+
+
+            <div class="menu-title">
+                <h3>MENU</h3>
+                <p> 
+                    SIGNATURE MENU
+                    <br>
+                    おすすめメニュー
+                </p>
+
+            </div>
+
+            <div class="menu-cards ob-container">
+                <!-- カードまとまり -->
+
+
+                <div class="menu-card-box">
+                    <!-- カード一つひとつ -->
+                    <img src="./images/IMG_6105.jpeg" alt="サンプル画像">
+
+                    <div class="card-description">
+                        <h4>Avocado & Poached Egg Sourdough</h4>
+                        <p>
+                            Avocado & Poached Egg Sourdough
+                            Creamy smashed avocado and a perfectly poached organic egg served on freshly baked sourdough toast, finished with chili flakes and sea salt.
+                            <br>
+                            香ばしく焼き上げた自家製サワードウブレッドに、濃厚なフレッシュアボカドととろけるオーガニック・ポーチドエッグを贅沢にのせました。ピリッと効かせたチリフレークとシーソルトがアクセントの、朝のエネルギーチャージにぴったりな看板プレートです。
+                        </p>
+
+                    </div>
+                
+                </div>
+
+                <div class="menu-card-box">
+                    <img src="./images/27CA5129-8125-4A5F-951C-A478EE9A3EFF_4_5005_c.jpeg" alt="サンプル画像">
+
+                    <div class="card-description">
+                        <h4> Signature Pour-Over</h4>
+                        <p>
+                            House-Roasted Coffee
+                            Small-batch organic beans roasted in-house and brewed to order. Smooth, aromatic, and bright—crafted to fuel your morning inspiration.
+                            <br>
+                            厳選したオーガニック豆を店内の焙煎機で丁寧に自家焙煎し、ご注文ごとに一杯ずつハンドドリップで抽出します。朝日のように爽やかな香りとすっきりとした後味が、あなたのクリエイティブな朝を心地よく目覚めさせます。
+                            
+                        </p>
+
+                    </div>
+                
+                </div>
+
+
+                <div class="menu-card-box">
+                    <img src="./images/7BB4E5AF-E49D-4996-9E51-F7C7161DB6E2.PNG" alt="サンプル画像">
+
+                    <div class="card-description">
+                        <h4>Golden Ricotta Pancakes</h4>
+                        <p>
+                            Golden Ricotta Pancakes 
+                            Airy, house-made ricotta pancakes topped with whipped honeycomb butter, fresh seasonal berries, and pure maple syrup.
+                            <br>
+                            リコッタチーズを贅沢に練り込んだ、雲のようにふわっと軽やかな特製パンケーキ。濃厚なハニーコームバターと甘酸っぱいフレッシュベリー、ピュアメープルシロップをたっぷり絡めてお楽しみください。
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <article id="gallery" class="gallery-section ob-container section-target">
+            <div class="menu-title">
+                <h3>GALLERY</h3>
+                <p> 
+                    THE MOMENTS
+                    <br>
+                    日々の一コマ
+                </p>
+
+            </div>
+
+            <div class="gallery-imgs">
+                <img src="./images/4C109CDF-62E1-4229-B4DC-AFB71B9A4A99_1_201_a.jpeg" alt="サンプル画像">
+                <img src="./images/13571931-6093-4112-A620-4EBF75E2E40F_1_201_a.jpeg" alt="サンプル画像">
+                <img src="./images/C868852E-ACD3-430C-9D69-3B34BB2FADB8_1_201_a.jpeg" alt="サンプル画像">
+                <img src="./images/B6AE9A0D-AC42-47F0-BB65-24AA42EA45D7_1_201_a.jpeg" alt="サンプル画像">
+                <img src="./images/A36B3225-72FF-417A-B8E7-29701EA8C081_1_201_a.jpeg" alt="サンプル画像">
+                <img src="./images/73251E5C-F280-4D36-9641-BB788AD50650.png" alt="サンプル画像">
+                
+            </div>
+
+        </article>
+
+        <article id="access" class="access-section ob-container section-target">
+
+            <div class="menu-title">
+                <h3>ACCESS</h3>
+                <p> 
+                    
+                    アクセス
+                </p>
+
+            </div>
+
+
+            <div class="map-description">
+               <div class="g-map">
+                     
+                     <iframe src="https://google.com" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                
+                </div>
+             
+                <div class="address-inner">
+                    <ul class="info-list">
+                        <li>
+                            <span class="info-label">ADDRESS</span>
+                            <span class="info-text">142 Mercer St, SoHo, New York, NY 10012</span>
+                        </li>
+
+                        <li>
+                            <span class="info-label">HOURS</span>
+                            <span class="info-text">7:00 AM -9:00 PM</span>
+                        </li>
+
+                        <li>
+                            <span class="info-label">CLOSED</span>
+                            <span class="info-text">EVERY TUESDAY</span>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer class="footer-section">
+
+        <div>
+            <p>&copy; 2026 GOOD DAYS COFFEE. All Rights Reserved.</p>
+        </div>
+    </footer>
+      <script>
+    document.querySelectorAll('.nav-wrapper a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('menu-toggle').checked = false;
+      });
+    });
+  </script>
+</body>
+</html>

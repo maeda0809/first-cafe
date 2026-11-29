@@ -1,0 +1,619 @@
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  overflow-x: clip;s
+  width: 100%;
+}
+body {
+  font-family: 'Montserrat', 'Noto Sans JP', sans-serif;
+  background-color: #fffbf3;
+}
+.ob-container{
+    padding: 150px;
+}
+
+.header-container{
+    padding:70px;
+}
+
+.header{
+    overflow-x: clip;
+    display: flex;
+    background-color: rgba(255, 255, 255, 0.9);
+    width: 100%;
+    padding: 20px 50px;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top:0 ;
+    z-index: 1000;
+    backdrop-filter: blur(8px);
+    text-align: center;
+    align-self: flex-start;
+}
+
+.hamburger {
+  display: none;
+}
+
+.header{
+    font-family: 'Cormorant Garamond', serif;
+}
+.header h3{
+    font-family: 'Arvo', serif;
+    color: #472a0d;
+}
+.header-nav{
+    display: flex;
+    letter-spacing: 0.08em;
+    word-spacing: 10px;
+    
+    align-items: center;     /* 上下の中心 */
+  justify-content: center;
+}
+
+.nav-wrapper{
+    display: flex;
+}
+
+.nav-text{
+    padding-right: 6px;
+    color: rgb(245, 176, 65);
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    }
+
+    
+    
+
+.nav-contact{
+    font-size: 12px;
+    border-radius: 30px;
+    padding: 12px 24px;
+    background-color: rgb(244, 170, 60);
+    text-decoration: none;
+    display: inline-block;
+    color: aliceblue;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.nav-contact:hover{
+    background-color: rgb(250, 150, 27);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.header-nav a{
+    padding-left: 20px;
+    padding-right: 20px;
+    border-left: 1px solid #c0c0c0;
+    font-size: 12px;
+}
+
+.top-img{
+    object-fit: fill;
+    width: 100%;
+    height: auto;
+}
+
+.top-img img{
+    width: 100%;
+    height: 100%;
+}
+
+.top{
+    position: relative;
+}
+
+.top-title {
+  position: absolute;
+  top: 50%;
+  left: 50%; /* 41% から 50% に修正 */
+  transform: translate(-50%, -50%);
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: bold;
+  font-size: 30px;
+  margin: 0;
+  white-space: nowrap;
+}
+.top-title h3{
+    color: #ffff;
+}
+
+.top-title p{
+    color: #ffff;
+}
+
+.concept-section{
+    color: #472a0d;
+}
+.concept-title{
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    color: #472a0d;
+    padding-bottom: 20px;
+}
+
+.marker {
+    font-size: 30px;
+  background: linear-gradient(transparent 60%, #f5e1a4 60%);
+  padding: 0 4px;
+  line-height: 1.8; /* 2行のマーカー同士がくっつかないよう行間を少し広げる */
+}
+.concept-title h3{
+    color: #4a2b0d;
+    letter-spacing: 0.01em;
+    font-family: 'Cormorant Garamond', serif;
+}
+.concept-title p{
+    width: fit-content;
+    font-size:30px;
+    margin-top: 10px;
+    color: #472a0d;
+    background: linear-gradient(transparent 70%, #f5e1a4 60%);
+}
+
+.concept-content{
+    display: flex;
+    gap: 20px;
+    font-family: 'Cormorant Garamond', serif;
+    
+}
+
+
+
+.concept-description{
+    
+  display:flex;
+  flex-direction: column;
+  gap:60px;
+}
+
+.concept-description p{
+    color: #472a0d;
+}
+
+.text p{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.text p:first-child {
+  padding-top: 60px; /* お好みの数値に調整してください */
+}
+
+.concept-img{
+ 
+    width: 100%;
+    height: auto;
+}
+
+.concept-img img{
+    width: 100%;
+  height: auto; /* 親の高さが auto の場合は height: auto; にする */
+  border-radius: 10px;
+  object-fit: cover; /* fill から cover に変更 */
+  display: block;
+}
+
+.concept-badge{
+    display: flex;
+    justify-content: space-between;
+    gap:10px;
+}
+
+.service-button{
+    flex:1;
+    background-color: rgb(253, 238, 219);
+    border:1px solid #e0d8cf;
+    border-radius: 20px;
+    padding: 25px, 15px;
+    text-align: center;
+    color: #4a2b0d;
+}
+
+.service-button i{
+    font-size: 28px;
+    margin-bottom: 15px;
+    padding-top: 15px;
+}
+
+.service-button h3{
+    font-size: 14px;
+    margin-bottom: 8px;
+
+}
+
+.service-button p{
+    font-size: 11px;
+    margin: 0;
+    padding-bottom: 10px;
+}
+
+.menu-title{
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    padding-bottom: 20px;
+    padding-top: 20px; 
+}
+
+.menu-title h3{
+     color: #4a2b0d;
+    letter-spacing: 0.01em;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.menu-title{
+    color: #4a2b0d;
+}
+.memu-section{
+    background-color: #fff8e4;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.menu-cards{
+    display: flex;
+    justify-content: space-between;
+    gap:20px
+}
+
+
+.menu-card-box {
+  width: 400px; /* 横並びにする場合は flex: 1; に変更してください */
+  background-color: #ffffff;
+  border: 1px solid #e0d8cf;
+  border-radius: 12px;
+  overflow: hidden; /* 画像の角がカードの角丸からはみ出さないようにする */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.menu-card-box:hover {
+  transform: translateY(-8px); /* 上に8px浮かせる */
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12); /* 影を広く濃くして立体感を出す */
+}
+
+/* 画像本体 */
+.menu-card-box img {
+    width: 100%;       /* カードの横幅いっぱいに広げる */
+  height: 200px;     /* 画像の高さをコンパクトに固定（お好みで調整可） */
+  object-fit: cover; /* 縦横比を崩さず枠いっぱいに切り抜く */
+  display: block;    
+  object-fit: cover;
+}
+.menu-card-box:nth-child(3) img {
+  object-position: center 65%; /* ← 数値を小さく（0%〜40%）すると上側が映ります */
+}
+
+.menu-card-box:nth-child(2) img {
+  object-position: center 68%; /* ← 数値を小さく（0%〜40%）すると上側が映ります */
+ 
+}
+
+.menu-card-box:nth-child(1) img {
+  object-position: center 35%;
+}
+
+.card-description{
+    padding: 15px;
+}
+.card-description p{
+    font-size: 13px;
+    color: #472a0d;
+
+}
+
+.card-description h4{ 
+    font-family: 'Cormorant Garamond', serif;
+    color: rgb(51, 21, 0);
+}
+.gallery-imgs{  
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    
+
+}
+
+.gallery-imgs img:hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transform: translateY(-8px); /* 上に8px浮かせる */
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12); /* 影を広く濃くして立体感を出す */
+}
+.gallery-imgs img{
+    width: 100%;
+  aspect-ratio: 1 / 1; /* 正方形に統一（横長にしたい場合は 4 / 3 に変更） */
+  overflow: hidden;
+  border-radius: 8px; 
+}
+
+.map-description{
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+
+
+.access-section{
+    text-align: center;
+}
+
+.info-list{
+    flex-direction: column;
+    display: flex;
+    gap: 50px;              /* ← 各行（ADDRESSとHOURSなど）の間の隙間 */
+    list-style: none;
+}
+
+.info-list li span{
+    
+    
+
+}
+
+.info-list li{
+    border-bottom: 1px solid #c5c5c5;
+    padding-bottom: 50px;
+    text-align: center;
+    flex-direction: column;
+    display: flex;
+    gap:10px;
+    color: #472a0d;
+}
+.footer-section{
+    
+    background-color: #4a2b0d;
+    text-align: center;
+  
+    padding: 20px;
+}
+
+.footer-section p{
+    color: #ffffff;
+     margin: 0;                 /* <p>タグの初期の余白を消す */
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;     /* 文字の間隔を少し広げておしゃれにする */
+  font-size: 10px;
+}
+
+.menu-toggle {
+  display: none;
+}
+@media (max-width: 1024px) {
+  /* ハンバーガーボタンを表示 */
+  .ob-container {
+    padding: 20px;
+  }
+}
+
+
+
+
+@media (max-width: 1024px) {
+  .concept-content{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    align-items: center;
+    
+  }
+}
+@media (max-width: 1024px) {
+  .menu-cards {
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    align-items: center;
+  
+    
+  }
+}
+
+@media (max-width: 1024px) {
+  .menu-cards img{
+ height: auto;          /* 固定のheight(px)を書いている場合は消すかautoにする */
+  aspect-ratio: 16 / 9; 
+    
+  }
+}
+
+
+  
+
+@media (max-width: 1024px) {
+  .gallery-imgs {
+    
+    gap:20px;
+    align-items: center;
+    grid-template-columns: repeat(2, 1fr);
+    
+  }
+}
+
+@media (max-width: 1024px) {
+  .map-description {
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    align-items: center;
+    
+  }
+}
+
+
+@media (max-width: 1024px) {
+  /* ハンバーガーボタンを表示 */
+  .hamburger {
+    display: block;
+    width: 30px;
+    height: 22px;
+    position: relative;
+    background: none;
+    border: none;
+    cursor: pointer;
+    z-index: 100;
+  }
+
+  .hamburger span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #333; /* ヘッダーが暗い画像の上なら #fff に変更 */
+    position: absolute;
+    left: 0;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  .hamburger span:nth-child(1) { top: 0; }
+  .hamburger span:nth-child(2) { top: 10px; }
+  .hamburger span:nth-child(3) { bottom: 0; }
+
+  /* 開いた時の「×」アニメーション */
+  .hamburger.is-active span:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+  }
+  .hamburger.is-active span:nth-child(2) {
+    opacity: 0;
+  }
+  .hamburger.is-active span:nth-child(3) {
+    transform: translateY(-10px) rotate(-45deg);
+  }
+
+  /* 全画面メニュー */
+@media (max-width: 1024px) {
+  /* ハンバーガーボタンを表示 */
+  .hamburger {
+    display: block;
+    width: 30px;
+    height: 22px;
+    position: relative;
+    cursor: pointer;
+    z-index: 100;
+  }
+
+  .hamburger span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #333;
+    position: absolute;
+    left: 0;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+  }
+
+  .hamburger span:nth-child(1) { top: 0; }
+  .hamburger span:nth-child(2) { top: 10px; }
+  .hamburger span:nth-child(3) { bottom: 0; }
+
+  /* チェックが入ったら三本線を「×」に変形 */
+  .menu-toggle:checked ~ .hamburger span:nth-child(1) {
+    transform: translateY(10px) rotate(45deg);
+  }
+  .menu-toggle:checked ~ .hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+  .menu-toggle:checked ~ .hamburger span:nth-child(3) {
+    transform: translateY(-10px) rotate(-45deg);
+  }
+
+  /* 全画面スライドメニュー */
+  .nav-wrapper {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 100%;
+    height: 100dvh;
+    background-color: rgba(255, 255, 255, 0.96);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    transition: right 0.4s ease;
+    z-index: 90;
+  }
+
+  /* チェックが入ったらメニューを画面内にスライドイン */
+  .menu-toggle:checked ~ .nav-wrapper {
+    right: 0;
+  }
+
+  /* リンクを押して各セクション（:target）へ移動した時はメニューを閉じる */
+ 
+  .header-nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 20px 0px;
+  }
+
+  .nav-text,
+  .header-nav a {
+    font-size: 18px;
+    border-left: none;
+    border-right: none; /* 先ほどの右線も念のため消去 */
+  }
+}
+}
+
+@media (max-width: 1024px) {
+  .top-title{
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .marker {
+   font-size: 16px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .concept-description p{
+   font-size: 12px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .service-button p{
+   font-size: 8px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .service-button h3{
+   font-size: 10px;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .text p:first-child {
+  padding-top: 10px; /* お好みの数値に調整してください */
+  padding-bottom: 0;
+}
+}
+
+
+@media (max-width: 1024px) {
+  .menu-card-box {
+  width: 100%; 
+}
+}
+
+
+@media (max-width: 1024px) {
+  .concept-description {
+  gap:10px;
+}
+}
+
