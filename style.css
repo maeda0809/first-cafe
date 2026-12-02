@@ -633,3 +633,9 @@ body {
 }
 }
 
+@media screen and (max-width: 1024px) {
+  .g-map {
+    max-width: 500px; 
+    height: 300px;   
+  }
+}
